@@ -1,0 +1,51 @@
+/* Sidebar.css */
+
+.helix-sidebar {
+    width: 250px;
+    height: 100vh;
+    background: #0f0f17; 
+    border-right: 1px solid #1e1e2e;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.logo {
+    color: #89b4fa; 
+    margin-bottom: 40px;
+    font-size: 1.8rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-align: center;
+    text-shadow: 0 0 15px rgba(137, 180, 250, 0.3);
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 18px;
+    color: #a6adc8; 
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-bottom: 8px;
+    font-weight: 500;
+}
+
+.nav-item:hover {
+    background-color: rgba(203, 166, 247, 0.1);
+    color: #cba6f7; 
+    transform: translateX(5px);
+}
+
+.nav-item.active {
+    background: linear-gradient(90deg, #89b4fa, #cba6f7); 
+    color: #11111b; 
+    box-shadow: 0 4px 15px rgba(137, 180, 250, 0.2);
+}
+
+
+.nav-item.active svg {
+    stroke: #11111b;
+}

@@ -1,0 +1,110 @@
+
+.helix-header {
+  height: 80px;
+  width: 100%; 
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+  background-color: #0f0f17; 
+  border-bottom: 1px solid #1e1e2e; 
+  color: #cdd6f4; 
+}
+
+.user-info h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.user-info p {
+  font-size: 0.9rem; 
+  color: #a6adc8; 
+}
+
+.destaque {
+  color: #89b4fa; 
+  font-weight: bold;
+}
+
+.badge {
+  background-color: rgba(137, 180, 250, 0.1); 
+  color: #89b4fa; 
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: 1px solid #89b4fa;
+  font-size: 11px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.notificacoes {
+  background: transparent;
+  border: none;
+  color: #a6adc8;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+
+
+.notificacoes:hover {
+  color: #cba6f7; 
+  transform: scale(1.1);
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: rgba(30, 30, 46, 0.6); 
+  padding: 8px 16px;
+  border-radius: 12px;
+  border: 1px solid #313244;
+  transition: all 0.3s ease;
+  width: 100%;
+  max-width: 400px; 
+}
+
+
+.search-bar:focus-within {
+  border-color: #89b4fa; 
+  box-shadow: 0 0 12px rgba(137, 180, 250, 0.2);
+  background-color: #1e1e2e;
+}
+
+.search-bar input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #cdd6f4;
+  font-size: 0.95rem;
+  width: 100%;
+}
+
+.search-bar input::placeholder {
+  color: #6c7086;
+  font-weight: 400;
+}
+
+
+.search-bar svg {
+  flex-shrink: 0;
+  transition: transform 0.2s ease;
+}
+
+.search-bar:focus-within svg {
+  transform: scale(1.1);
+  color: #89b4fa !important; 
+}

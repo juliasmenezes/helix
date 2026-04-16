@@ -1,0 +1,53 @@
+.helix-app {
+  display: flex;
+  min-height: 100vh; 
+  background-color: #11111b;
+  color: #cdd6f4;
+  font-family: 'Inter', sans-serif;
+}
+
+.helix-main {
+  flex: 1; 
+  display: flex;
+  flex-direction: column;
+}
+
+.helix-content {
+  padding: 40px;
+  background: radial-gradient(circle at top left, #1e1e2e, #11111b); 
+}
+
+.section-title {
+  margin-bottom: 25px;
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #cdd6f4; 
+  border-left: 4px solid #89b4fa; 
+  padding-left: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.helix-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); 
+  gap: 30px; 
+}
+
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #11111b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #313244;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #45475a;
+}
